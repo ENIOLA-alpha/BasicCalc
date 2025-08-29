@@ -1,0 +1,8 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.BasicCalc" parent="Theme.AppCompat">
+        <item name="android:colorPrimary">@color/orange</item>
+    </style>
+
+    <style name="Theme.BasicCalc" parent="Base.Theme.BasicCalc" />
+</resources>
